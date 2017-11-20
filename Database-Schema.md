@@ -53,6 +53,7 @@
 | column name   | data type   | details  |
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
+| tag | string | not null, indexed |
 | post_id | integer | not null, indexed, foreign key |
 | created at | datetime | not null |
 | updated at | datetime | not null |
