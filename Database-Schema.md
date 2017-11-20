@@ -7,4 +7,35 @@
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
 | img_url | string | |
+| created at | datetime | not null |
+| updated at | datetime | not null |
+
+## Posts
+| column name   | data type   | details  |
+| ------------- |:-------------:| -----:|
+| id      | integer | not null, primary key |
+| img_url | string | not null |
+| author_id | integer | not null, indexed | 
+| created at | datetime | not null |
+| updated at | datetime | not null |
+
+## Comments
+| column name   | data type   | details  |
+| ------------- |:-------------:| -----:|
+| id      | integer | not null, primary key |
+| body | string | not null | 
+| post_id | integer | not null, indexed, foreign key |
+| author_id | integer | not null, indexed, foreign key |
+| created at | datetime | not null |
+| updated at | datetime | not null |
+
+## Likes
+| column name   | data type   | details  |
+| ------------- |:-------------:| -----:|
+| id      | integer | not null, primary key |
+| post_id | integer | not null, indexed, foreign key |
+| user_id | integer | not null, indexed, foreign key |
+| created at | datetime | not null |
+| updated at | datetime | not null |
+
 
