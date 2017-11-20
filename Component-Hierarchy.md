@@ -21,6 +21,14 @@ PostIndexContainer + PostIndex
 * Components:
   * PostIndexItem
     * State: posts[:id], users[:id], ui
+  * CommentsContainer + Comments
+    * State: posts, comments, users
+    * Components:
+      * CommentItem
+        * State: posts[:id], users[:id], comments[:id], ui
+      * Likes
+        * State: posts[:id], users[:id], ui
+  
 
 ProfileIndexContainer + PostIndex
 
@@ -32,13 +40,21 @@ ProfileIndexContainer + PostIndex
 
 PostShowContainer + PostShow
 
-Route: /#/posts/:postId
-State: posts[:id], users[:id], ui
+* Route: /#/posts/:postId
+* State: posts[:id], users[:id], ui
+* Components:
+  * CommentsContainer + Comments
+    * State: posts, comments, users
+    * Components:
+      * CommentItem
+        * State: posts[:id], users[:id], comments[:id], ui
+      * Likes
+        * State: posts[:id], users[:id], ui
 
 PostFormContainer + PostForm
 
-Route: /#/chirps/new
-State:errors.chirpForm
+* Route: /#/posts/new
+* State: errors.postForm
 
 ## Session
 
