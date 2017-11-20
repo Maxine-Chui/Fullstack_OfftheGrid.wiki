@@ -1,6 +1,6 @@
 ## Users
 | column name   | data type   | details  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| id      | integer | not null, primary key |
+| username      | string      |   not null, unique |
+| email | string      |    not null, unique |
