@@ -1,1 +1,1 @@
-Wireframes
+Wireframes[Wireframe](https://github.com/Maxine-Chui/Fullstack_Instaclone/tree/master/Wireframe)
