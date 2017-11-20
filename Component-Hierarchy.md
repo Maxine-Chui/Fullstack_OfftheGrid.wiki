@@ -10,7 +10,7 @@
    * Components:
        * SessionButtonsContainer + SessionButtons 
          * State: session
-       **Note**: All other components are rendered inside of MainPage
+       * **Note**: All other components are rendered inside of MainPage
 
 ## Posts
 
