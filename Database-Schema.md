@@ -15,7 +15,9 @@
 | ------------- |:-------------:| -----:|
 | id      | integer | not null, primary key |
 | img_url | string | not null |
-| author_id | integer | not null, indexed | 
+| location | string | |
+| author_id | integer | not null, indexed, foreign key | 
+| caption | string | |
 | created at | datetime | not null |
 | updated at | datetime | not null |
 
@@ -44,5 +46,13 @@
 | id      | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key |
 | follower_id | integer | not null, indexed, foreign key |
+| created at | datetime | not null |
+| updated at | datetime | not null |
+
+## Hashtags
+| column name   | data type   | details  |
+| ------------- |:-------------:| -----:|
+| id      | integer | not null, primary key |
+| post_id | integer | not null, indexed, foreign key |
 | created at | datetime | not null |
 | updated at | datetime | not null |
