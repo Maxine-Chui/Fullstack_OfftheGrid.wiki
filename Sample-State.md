@@ -69,7 +69,7 @@
     locations: {
       1: {
         id: 1,
-        location: "33N, 50W",
+        location: "King's Landing", //should this be GPS coordinates?
         post_id: 1,
         author: "sony"
       }
