@@ -1,1 +1,1 @@
-[Wireframe](https://github.com/Maxine-Chui/Fullstack_Instaclone/tree/master/Wireframe)
+![](https://github.com/Maxine-Chui/Fullstack_Instaclone/blob/master/Wireframe/Session%20Form.png?raw=true)
