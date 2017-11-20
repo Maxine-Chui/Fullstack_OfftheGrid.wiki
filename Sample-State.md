@@ -7,7 +7,9 @@
         img_url: "url/url",
         author_id: 1,
         likes: 12,
-        comments: [1, 2, 3]
+        comments: [1, 2, 3],
+        location: some location Id,
+        hashtags: [1, 2, 3]
       },
       2: {
         id: 2,
@@ -48,6 +50,26 @@
       1: {
         id: 1,
         body: "blah blah",
+        post_id: 1,
+        author: "sony"
+      }
+    },
+    hashtags: {
+      1: {
+        id: 1,
+        tag: "#codingisfun",
+        post_id: 1,
+      },
+      2: {
+        id: 2,
+        tag: "#codingishard",
+        post_id: 1,
+      }
+    },
+    locations: {
+      1: {
+        id: 1,
+        location: "33N, 50W",
         post_id: 1,
         author: "sony"
       }
