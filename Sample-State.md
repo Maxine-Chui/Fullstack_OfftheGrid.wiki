@@ -1,3 +1,4 @@
+```javascript
 {  
   entities: {
     posts: {
@@ -66,3 +67,4 @@
     }
   }
 }
+```
