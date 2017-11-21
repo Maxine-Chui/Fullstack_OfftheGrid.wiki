@@ -6,7 +6,6 @@
 | email | string      |    not null, indexed, unique |
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
-| location | string | indexed |
 | img_url | string | |
 | created at | datetime | not null |
 | updated at | datetime | not null |
@@ -17,6 +16,7 @@
 | id      | integer | not null, primary key |
 | img_url | string | not null |
 | author_id | integer | not null, indexed, foreign key | 
+| location | string | indexed |
 | caption | string | |
 | created at | datetime | not null |
 | updated at | datetime | not null |
