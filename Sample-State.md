@@ -51,7 +51,7 @@
         id: 1,
         body: "blah blah",
         post_id: 1,
-        author: "sony"
+        author: "sony" //should this be author_id?
       }
     },
     hashtags: {
